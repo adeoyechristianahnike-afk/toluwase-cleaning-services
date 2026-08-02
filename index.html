@@ -177,6 +177,16 @@
     transform:translate(-50%,-50%);
     width:56%;
   }
+  .hero-art .hero-photo{
+    position:absolute;
+    inset:6%;
+    width:88%;
+    height:88%;
+    object-fit:cover;
+    border-radius:38% 62% 60% 40% / 44% 42% 58% 56%;
+    border:6px solid var(--white);
+    box-shadow:0 16px 34px rgba(30,58,76,0.22);
+  }
   .hero-art .spark{
     position:absolute;
     width:34px;
@@ -424,10 +434,7 @@
       </div>
       <div class="hero-art">
         <div class="blob"></div>
-        <svg class="drop" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
-          <path d="M32 8C32 8,49 29,49 41C49 51.4934,41.4934 59,32 59C22.5066 59,15 51.4934,15 41C15 29,32 8,32 8Z" fill="#FFC72C"/>
-          <path d="M24.5 38C24.5 33,28 28,33 26.5C29 29,27 33.5,27 38C27 42.5,29 47,33 49.5C28 48.5,24.5 43.5,24.5 38Z" fill="#4FC3E8" opacity="0.9"/>
-        </svg>
+        <img class="hero-photo" src="https://images.unsplash.com/photo-1758273238947-7eb530b408e4?fm=jpg&amp;q=80&amp;w=900&amp;auto=format&amp;fit=crop" alt="Woman happily vacuuming a bright, modern room" loading="eager">
         <svg class="spark s1" viewBox="0 0 24 24" fill="#FFC72C" xmlns="http://www.w3.org/2000/svg"><path d="M12 0l2.2 8.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
         <svg class="spark s2" viewBox="0 0 24 24" fill="#ffffff" xmlns="http://www.w3.org/2000/svg"><path d="M12 0l2.2 8.8L22 12l-7.8 2.2L12 22l-2.2-7.8L2 12l7.8-2.2z"/></svg>
       </div>
